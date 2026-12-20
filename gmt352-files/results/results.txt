@@ -1,0 +1,360 @@
+DROP TABLE
+SELECT 1455
+CREATE INDEX
+SELECT 11510
+CREATE INDEX
+ANALYZE
+ANALYZE
+SELECT 1455
+         name         | zones | pct_area_covered 
+----------------------+-------+------------------
+ Neuwerk              |    17 |              0.0
+ Wohldorf-Ohlstedt    |    31 |             34.9
+ Duvenstedt           |    12 |             44.1
+ Rissen               |    27 |             47.6
+ Francop              |    17 |             49.1
+ Moorburg             |    19 |             49.1
+ Lemsahl-Mellingstedt |    15 |             49.5
+ Neugraben-Fischbek   |    33 |             51.0
+ Finkenwerder         |    29 |             52.7
+ Neuenfelde           |    26 |             54.5
+ Altengamme           |    28 |             56.1
+ Reitbrook            |    15 |             56.1
+ Altenwerder          |    14 |             60.3
+ Curslack             |    18 |             62.7
+ Sülldorf             |    12 |             63.5
+ Hummelsbüttel        |    18 |             65.7
+ Fuhlsbüttel          |    16 |             66.8
+ Neuland              |    15 |             67.7
+ Heimfeld             |    25 |             68.9
+ Neuengamme           |    31 |             70.1
+ Kirchwerder          |    45 |             70.9
+ Marmstorf            |    14 |             70.9
+ Spadenland           |    10 |             71.3
+ Hausbruch            |    19 |             71.7
+ Tatenberg            |     8 |             73.1
+ Gut Moor             |     5 |             73.5
+ Eißendorf            |    17 |             74.8
+ Bergstedt            |    12 |             75.8
+ Wilhelmsburg         |    51 |             77.4
+ Rahlstedt            |    40 |             78.5
+ Rönneburg            |     6 |             79.1
+ Waltershof           |    18 |             81.2
+ Moorfleet            |    12 |             82.6
+ Lohbrügge            |    25 |             83.2
+ Billwerder           |    19 |             83.7
+ Ochsenwerder         |    24 |             83.7
+ Sasel                |    16 |             84.5
+ Niendorf             |    20 |             84.7
+ Blankenese           |    15 |             85.4
+ Billstedt            |    26 |             86.8
+ Uhlenhorst           |     7 |             87.5
+ Rothenburgsort       |    16 |             88.3
+ Osdorf               |    13 |             90.3
+ Schnelsen            |    16 |             90.4
+ Rotherbaum           |     8 |             91.3
+ Langenhorn           |    22 |             91.7
+ Neuallermöhe         |    12 |             91.7
+ Steinwerder          |    14 |             92.1
+ Poppenbüttel         |    16 |             92.2
+ Eidelstedt           |    16 |             93.3
+ Horn                 |    14 |             93.4
+ Volksdorf            |    21 |             94.0
+ Bahrenfeld           |    19 |             94.1
+ Wilstorf             |     7 |             94.2
+ Allermöhe            |    20 |             94.7
+ Bergedorf            |    21 |             95.1
+ Groß Borstel         |     9 |             95.4
+ Kleiner Grasbrook    |    10 |             95.8
+ Steilshoop           |     5 |             95.8
+ Cranz                |     5 |             96.2
+ Bramfeld             |    19 |             96.8
+ Farmsen-Berne        |    16 |             97.5
+ Hamm                 |     9 |             97.5
+ St. Georg            |     5 |             97.6
+ Lurup                |    13 |             97.7
+ Veddel               |    10 |             97.9
+ Marienthal           |     8 |             98.0
+ Nienstedten          |    10 |             98.0
+ Sinstorf             |     9 |             98.1
+ Winterhude           |    16 |             98.4
+ Hohenfelde           |     5 |             98.9
+ Jenfeld              |    12 |             99.1
+ Iserbrook            |     9 |             99.2
+ Billbrook            |    11 |             99.7
+ Langenbek            |     4 |             99.7
+ Wellingsbüttel       |     9 |             99.7
+ Harvestehude         |     6 |             99.8
+ Tonndorf             |     8 |             99.9
+ Alsterdorf           |     9 |            100.0
+ Altona-Altstadt      |     8 |            100.0
+ Altona-Nord          |     7 |            100.0
+ Barmbek-Nord         |     9 |            100.0
+ Barmbek-Süd          |     6 |            100.0
+ Borgfelde            |     3 |            100.0
+ Dulsberg             |     5 |            100.0
+ Eilbek               |     6 |            100.0
+ Eimsbüttel           |     7 |            100.0
+ Eppendorf            |     6 |            100.0
+ Groß Flottbek        |     7 |            100.0
+ HafenCity            |     7 |            100.0
+ Hamburg-Altstadt     |     4 |            100.0
+ Hammerbrook          |     7 |            100.0
+ Harburg              |     9 |            100.0
+ Hoheluft-Ost         |     2 |            100.0
+ Hoheluft-West        |     3 |            100.0
+ Lokstedt             |    10 |            100.0
+ Neustadt             |     6 |            100.0
+ Ohlsdorf             |    14 |            100.0
+ Othmarschen          |    11 |            100.0
+ Ottensen             |     6 |            100.0
+ St. Pauli            |     6 |            100.0
+ Stellingen           |    12 |            100.0
+ Sternschanze         |     4 |            100.0
+ Wandsbek             |    11 |            100.0
+(104 rows)
+
+        name        | cell_x | cell_y | zone_km2 | pct_area_covered 
+--------------------+--------+--------+----------+------------------
+ Wohldorf-Ohlstedt  |    577 |   5953 |     1.00 |              0.0
+ Wohldorf-Ohlstedt  |    576 |   5953 |     1.00 |              0.0
+ Altengamme         |    583 |   5921 |     1.00 |              0.0
+ Neuwerk            |    467 |   5974 |     1.00 |              0.0
+ Neuenfelde         |    553 |   5928 |     1.00 |              0.0
+ Wohldorf-Ohlstedt  |    576 |   5952 |     1.00 |              0.0
+ Altengamme         |    583 |   5922 |     0.99 |              0.0
+ Neugraben-Fischbek |    556 |   5922 |     0.99 |              0.0
+ Rissen             |    550 |   5939 |     0.98 |              0.0
+ Neugraben-Fischbek |    555 |   5923 |     0.97 |              0.0
+(10 rows)
+
+      name      | avg_delay | n 
+----------------+-----------+---
+ Hallerstraße   |     15.75 | 2
+ Ritterstraße   |     12.00 | 2
+ Farmsen        |     10.65 | 2
+ Jungfernstieg  |      9.65 | 4
+ Friedrichsberg |      9.00 | 3
+ Saarlandstraße |      8.63 | 3
+ Uhlandstraße   |      8.55 | 6
+ Billstedt      |      8.15 | 2
+ Landwehr       |      8.05 | 2
+ Hammer Kirche  |      7.85 | 4
+(10 rows)
+
+         name         | step_free_confirmed | not_accessible | unknown_status | total_stops 
+----------------------+---------------------+----------------+----------------+-------------
+ Rahlstedt            |                  17 |              0 |            182 |         199
+ Wilhelmsburg         |                   7 |              0 |            163 |         170
+ Kirchwerder          |                   0 |              0 |            134 |         134
+ Billstedt            |                  21 |              0 |            125 |         146
+ Bergedorf            |                  19 |              0 |            123 |         142
+ Lohbrügge            |                   0 |              0 |             99 |          99
+ Bramfeld             |                   0 |              0 |             98 |          98
+ Billbrook            |                   0 |              0 |             85 |          85
+ Schnelsen            |                   2 |              0 |             82 |          84
+ Neuengamme           |                   0 |              0 |             74 |          74
+ Bahrenfeld           |                   3 |              0 |             74 |          77
+ Rissen               |                   4 |              0 |             71 |          75
+ Neugraben-Fischbek   |                   8 |              0 |             70 |          78
+ Winterhude           |                  14 |              0 |             67 |          81
+ Eidelstedt           |                  10 |              0 |             66 |          76
+ Heimfeld             |                   2 |              0 |             66 |          68
+ Finkenwerder         |                   0 |              0 |             65 |          65
+ Farmsen-Berne        |                  13 |              0 |             63 |          76
+ Wandsbek             |                  17 |              0 |             63 |          80
+ Jenfeld              |                   1 |              0 |             61 |          62
+ Allermöhe            |                   0 |              0 |             60 |          60
+ Langenhorn           |                  13 |              0 |             60 |          73
+ Eißendorf            |                   0 |              0 |             56 |          56
+ Lurup                |                   0 |              0 |             55 |          55
+ Poppenbüttel         |                   9 |              0 |             55 |          64
+ Ohlsdorf             |                  17 |              0 |             54 |          71
+ Hamm                 |                  13 |              0 |             54 |          67
+ Neuenfelde           |                   0 |              0 |             53 |          53
+ Neuallermöhe         |                   0 |              0 |             53 |          53
+ Altona-Altstadt      |                   7 |              0 |             51 |          58
+ Blankenese           |                   7 |              0 |             51 |          58
+ Rothenburgsort       |                   4 |              0 |             51 |          55
+ Osdorf               |                   3 |              0 |             50 |          53
+ Horn                 |                   9 |              0 |             49 |          58
+ Niendorf             |                  17 |              0 |             49 |          66
+ Othmarschen          |                   2 |              0 |             49 |          51
+ Barmbek-Nord         |                  26 |              0 |             49 |          75
+ Harburg              |                  21 |              0 |             48 |          69
+ Hausbruch            |                   5 |              0 |             47 |          52
+ Ottensen             |                   2 |              0 |             46 |          48
+ Ochsenwerder         |                   0 |              0 |             45 |          45
+ Lokstedt             |                   6 |              0 |             44 |          50
+ Eimsbüttel           |                  21 |              0 |             42 |          63
+ Hummelsbüttel        |                   0 |              0 |             42 |          42
+ Eppendorf            |                   6 |              0 |             41 |          47
+ Sasel                |                   0 |              0 |             40 |          40
+ Tonndorf             |                   7 |              0 |             38 |          45
+ Alsterdorf           |                   4 |              0 |             36 |          40
+ Hammerbrook          |                   3 |              0 |             36 |          39
+ Stellingen           |                   8 |              0 |             35 |          43
+ Barmbek-Süd          |                   6 |              0 |             34 |          40
+ Volksdorf            |                  13 |              0 |             34 |          47
+ HafenCity            |                  12 |              0 |             33 |          45
+ Veddel               |                   7 |              0 |             32 |          39
+ Hamburg-Altstadt     |                  12 |              0 |             32 |          44
+ Iserbrook            |                   3 |              0 |             30 |          33
+ Steinwerder          |                   0 |              0 |             29 |          29
+ Curslack             |                   0 |              0 |             29 |          29
+ Altona-Nord          |                  13 |              0 |             29 |          42
+ Groß Borstel         |                   0 |              0 |             29 |          29
+ Nienstedten          |                   3 |              0 |             29 |          32
+ St. Georg            |                  37 |              0 |             28 |          65
+ Sinstorf             |                   0 |              0 |             28 |          28
+ Altengamme           |                   0 |              0 |             28 |          28
+ Billwerder           |                   6 |              0 |             27 |          33
+ Eilbek               |                  12 |              0 |             26 |          38
+ Marienthal           |                   2 |              0 |             26 |          28
+ Kleiner Grasbrook    |                   0 |              0 |             26 |          26
+ Neuland              |                   0 |              0 |             26 |          26
+ St. Pauli            |                   8 |              0 |             25 |          33
+ Marmstorf            |                   0 |              0 |             25 |          25
+ Neustadt             |                  33 |              0 |             24 |          57
+ Steilshoop           |                   0 |              0 |             24 |          24
+ Wilstorf             |                   0 |              0 |             23 |          23
+ Rotherbaum           |                  11 |              0 |             23 |          34
+ Moorfleet            |                   0 |              0 |             22 |          22
+ Moorburg             |                   0 |              0 |             22 |          22
+ Fuhlsbüttel          |                  14 |              0 |             22 |          36
+ Waltershof           |                   0 |              0 |             22 |          22
+ Uhlenhorst           |                   3 |              0 |             20 |          23
+ Bergstedt            |                   0 |              0 |             20 |          20
+ Francop              |                   0 |              0 |             19 |          19
+ Groß Flottbek        |                   0 |              0 |             17 |          17
+ Lemsahl-Mellingstedt |                   0 |              0 |             17 |          17
+ Harvestehude         |                  13 |              0 |             17 |          30
+ Borgfelde            |                   0 |              0 |             16 |          16
+ Duvenstedt           |                   0 |              0 |             15 |          15
+ Hoheluft-West        |                   0 |              0 |             14 |          14
+ Dulsberg             |                   9 |              0 |             13 |          22
+ Wellingsbüttel       |                   4 |              0 |             12 |          16
+ Cranz                |                   0 |              0 |             12 |          12
+ Sülldorf             |                   7 |              0 |             12 |          19
+ Wohldorf-Ohlstedt    |                   2 |              0 |             12 |          14
+ Hohenfelde           |                  10 |              0 |             10 |          20
+ Tatenberg            |                   0 |              0 |             10 |          10
+ Altenwerder          |                   0 |              0 |             10 |          10
+ Reitbrook            |                   0 |              0 |             10 |          10
+ Langenbek            |                   0 |              0 |              8 |           8
+ Sternschanze         |                   4 |              0 |              8 |          12
+ Gut Moor             |                   0 |              0 |              8 |           8
+ Rönneburg            |                   0 |              0 |              8 |           8
+ Spadenland           |                   0 |              0 |              6 |           6
+ Hoheluft-Ost         |                   0 |              0 |              4 |           4
+ Neuwerk              |                   0 |              0 |              0 |           0
+(104 rows)
+
+  period  | avg_delay |  n  
+----------+-----------+-----
+ OFF-PEAK |      4.92 | 176
+ PEAK     |      5.00 |  74
+(2 rows)
+
+              name              | faulty_facilities | avg_delay 
+--------------------------------+-------------------+-----------
+ Jungfernstieg                  |                 2 |      9.65
+ Feldstraße (Heiligengeistfeld) |                 2 |      6.90
+ Hauptbahnhof Nord              |                 2 |      6.73
+ Ottensen                       |                 2 |      6.50
+ Hamburg Hbf                    |                 2 |      5.50
+ Hamburg-Harburg                |                 2 |      3.60
+ Emilienstraße                  |                 2 |      2.25
+ Neugraben                      |                 2 |      2.20
+ Veddel (BallinStadt)           |                 2 |      2.15
+ Hauptbahnhof Süd               |                 2 |      1.20
+ Lohmühlenstraße                |                 2 |      1.10
+ Fischbek                       |                 2 |          
+ Hamburg Hbf                    |                 2 |          
+ Hamburg-Altona                 |                 2 |          
+ Hallerstraße                   |                 1 |     15.75
+ Tonndorf                       |                 1 |     15.40
+ Ritterstraße                   |                 1 |     12.00
+ Farmsen                        |                 1 |     10.65
+ Rübenkamp (City Nord)          |                 1 |     10.00
+ Wandsbeker Chaussee            |                 1 |      9.80
+ Hamburg Hbf                    |                 1 |      9.00
+ Uhlandstraße                   |                 1 |      8.55
+ Hammer Kirche                  |                 1 |      7.85
+ Wandsbek Markt                 |                 1 |      7.57
+ Blankenese                     |                 1 |      7.40
+ Hamburg Hbf                    |                 1 |      7.27
+ Elbbrücken                     |                 1 |      7.00
+ Othmarschen                    |                 1 |      6.70
+ Hamburger Straße               |                 1 |      6.50
+ Burgstraße                     |                 1 |      6.32
+ Berne                          |                 1 |      6.20
+ Hudtwalckerstraße              |                 1 |      6.20
+ Eidelstedt Zentrum             |                 1 |      5.75
+ Horner Rennbahn                |                 1 |      5.58
+ Altona                         |                 1 |      5.38
+ Fuhlsbüttel Nord               |                 1 |      4.85
+ Hoheluftbrücke                 |                 1 |      4.70
+ Hochkamp                       |                 1 |      4.70
+ Ohlstedt                       |                 1 |      4.65
+ Klosterstern                   |                 1 |      4.60
+ Berliner Tor                   |                 1 |      4.40
+ Überseequartier                |                 1 |      4.35
+ Lattenkamp (Sporthalle)        |                 1 |      4.23
+ Lübecker Straße                |                 1 |      4.22
+ Landungsbrücken                |                 1 |      4.20
+ Alter Teichweg                 |                 1 |      4.03
+ Jungfernstieg                  |                 1 |      4.03
+ Dammtor (Messe/CCH)            |                 1 |      3.90
+ Volksdorf                      |                 1 |      3.90
+ Billstedt                      |                 1 |      3.77
+ Lübecker Straße                |                 1 |      3.40
+ Fuhlsbüttel Nord               |                 1 |      3.30
+ Berliner Tor                   |                 1 |      3.30
+ Hagenbecks Tierpark            |                 1 |      3.20
+ Lutterothstraße                |                 1 |      3.15
+ Meßberg                        |                 1 |      2.95
+ Hudtwalckerstraße              |                 1 |      2.84
+ Wartenau                       |                 1 |      2.42
+ Hasselbrook                    |                 1 |      2.15
+ Rödingsmarkt                   |                 1 |      2.00
+ Landwehr                       |                 1 |      2.00
+ Wandsbek Markt                 |                 1 |      1.80
+ Wartenau                       |                 1 |      1.80
+ Langenfelde                    |                 1 |      1.77
+ Langenhorn Markt               |                 1 |      1.48
+ Reeperbahn                     |                 1 |      1.03
+ Bahrenfeld                     |                 1 |      0.80
+ Stephansplatz (Oper/CCH)       |                 1 |      0.50
+ Hamburg-Harburg                |                 1 |          
+ Barmbek                        |                 1 |          
+ Hamburg-Altona                 |                 1 |          
+ Bergedorf                      |                 1 |          
+ Rahlstedt                      |                 1 |          
+ Allermöhe                      |                 1 |          
+ Dammtor (Messe/CCH)            |                 1 |          
+ Elbgaustraße                   |                 1 |          
+ Hammerbrook (City Süd)         |                 1 |          
+ Hamburg Hbf                    |                 1 |          
+ Stellingen (Arenen)            |                 1 |          
+ Eidelstedt                     |                 1 |          
+ Hamburg Hbf                    |                 1 |          
+ Alte Wöhr (Stadtpark)          |                 1 |          
+ Ohlsdorf                       |                 1 |          
+ Ochsenzoll                     |                 1 |          
+(84 rows)
+
+         name         | stops_per_km2 
+----------------------+---------------
+ Neuwerk              |          0.00
+ Wohldorf-Ohlstedt    |          0.81
+ Reitbrook            |          1.44
+ Altenwerder          |          1.49
+ Spadenland           |          1.75
+ Altengamme           |          1.80
+ Lemsahl-Mellingstedt |          2.13
+ Francop              |          2.16
+ Moorburg             |          2.20
+ Duvenstedt           |          2.22
+(10 rows)
+
