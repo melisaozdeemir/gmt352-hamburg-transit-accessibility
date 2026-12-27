@@ -2,7 +2,8 @@
 
 **GMT 352 Geographical Information Systems, Complex Engineering Final Project**
 Hacettepe University, Department of Geomatics Engineering
-Student: MELİSA ÖZDEMİR , 2230674049 · Instructor: Dr. Berk Anbaroğlu
+Student: MELİSA ÖZDEMİR , 2230674049 
+Instructor: Dr. Berk Anbaroğlu
 
 A PostgreSQL/PostGIS database that links the real HVV (Hamburg) GTFS timetable to Hamburg's districts, delay records and facility (lift and escalator) status. It supports **UN SDG 11, target 11.2 / indicator 11.2.1** (access to public transport) and adds reliability and step-free accessibility questions that the indicator alone does not cover.
 
